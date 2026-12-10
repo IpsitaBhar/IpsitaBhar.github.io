@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Ipsita Bhar — Research</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --bg-soft:#f4f6f8; --bg-card:#ffffff;
+  --text:#101828; --muted:#475467; --faint:#667085;
+  --line:#e2e6ea; --line-strong:#cbd2d9;
+  --navy:#003057; --navy-2:#0b3d66; --gold:#9a7b1a; --gold-bg:#fdf6d8;
+  --accent:#003057; --pill-bg:#eef2f6; --pill-text:#1d3557;
+  --shadow:0 1px 3px rgba(16,24,40,.06), 0 8px 24px rgba(16,24,40,.05);
+  --radius:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0c1117; --bg-soft:#111820; --bg-card:#121a24;
+    --text:#eef2f6; --muted:#b8c2cc; --faint:#8a9aa8;
+    --line:#233140; --line-strong:#2e4156;
+    --navy:#7fb0d9; --navy-2:#a8cbe8; --gold:#d9b84a; --gold-bg:#2a2410;
+    --accent:#7fb0d9; --pill-bg:#1a2836; --pill-text:#cfe2f2;
+    --shadow:0 1px 3px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"IBM Plex Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.15;margin:0}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+.topnav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topnav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px}
+.brand{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.navlinks{display:flex;gap:4px;flex-wrap:wrap}
+.navlinks a{color:var(--muted);font-size:14px;font-weight:500;padding:10px 12px;min-height:40px;display:inline-flex;align-items:center;border-radius:8px}
+.navlinks a:hover{color:var(--text);background:var(--bg-soft);text-decoration:none}
+@media(max-width:640px){.navlinks a{padding:8px 8px;font-size:13px}.brand{display:none}}
+
+.hero{padding:52px 0 36px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:112px 1fr;gap:28px;align-items:start}
+@media(max-width:640px){.hero-grid{grid-template-columns:84px 1fr;gap:18px}.hero{padding:36px 0 28px}}
+.monogram{width:112px;height:112px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Newsreader",serif;font-size:42px;font-weight:600;letter-spacing:.02em;flex-shrink:0;position:relative;overflow:hidden}
+@media (prefers-color-scheme: dark){.monogram{background:#1d4e79}}
+@media(max-width:640px){.monogram{width:84px;height:84px;font-size:32px}}
+.monogram::after{content:"";position:absolute;inset:auto 0 18% 0;height:1px;background:rgba(255,255,255,.35);box-shadow:0 -10px 0 rgba(255,255,255,.18),0 10px 0 rgba(255,255,255,.18)}
+.hero h1{font-size:clamp(38px,6vw,56px);letter-spacing:-.01em}
+.role{font-size:18px;color:var(--text);margin-top:6px;font-weight:500}
+.affil{color:var(--muted);font-size:16px;margin-top:2px}
+.affil strong{font-weight:600;color:var(--text)}
+.interests{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pill{background:var(--pill-bg);color:var(--pill-text);font-size:13.5px;font-weight:500;padding:7px 13px;border-radius:999px;min-height:32px;display:inline-flex;align-items:center}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:10px;font-weight:600;font-size:14.5px;border:1px solid var(--line-strong);color:var(--text);background:var(--bg-card)}
+.btn:hover{text-decoration:none;border-color:var(--muted)}
+.btn.primary{background:var(--navy);border-color:var(--navy);color:#fff}
+@media (prefers-color-scheme: dark){.btn.primary{background:#1d4e79;border-color:#1d4e79}}
+.btn.primary:hover{background:var(--navy-2)}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.metrics{display:flex;gap:28px;margin-top:26px;padding-top:20px;border-top:1px dashed var(--line)}
+.metric b{display:block;font-family:"Newsreader",serif;font-size:26px;line-height:1}
+.metric span{font-size:12.5px;color:var(--faint);text-transform:uppercase;letter-spacing:.05em}
+.metrics-note{font-size:12.5px;color:var(--faint);margin-top:8px}
+
+.wave{margin-top:32px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-soft);padding:18px 18px 10px;overflow:hidden}
+.wave svg{width:100%;height:auto;display:block}
+.wave-cap{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--faint);letter-spacing:.04em;text-transform:uppercase;margin-top:8px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+
+section{padding:44px 0 8px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:20px;border-bottom:2px solid var(--text);padding-bottom:10px}
+.sec-head h2{font-size:28px}
+.sec-head .count{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--faint)}
+.lede{font-size:17px;color:var(--muted);max-width:72ch}
+.lede strong{color:var(--text)}
+
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:820px){.themes{grid-template-columns:1fr}}
+.theme{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:var(--bg-card);box-shadow:var(--shadow)}
+.theme .num{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--gold);letter-spacing:.08em}
+.theme h3{font-size:20px;margin:8px 0 8px}
+.theme p{margin:0;color:var(--muted);font-size:14.5px}
+
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{appearance:none;border:1px solid var(--line-strong);background:var(--bg-card);color:var(--muted);font:inherit;font-size:13.5px;font-weight:500;padding:9px 15px;min-height:40px;border-radius:999px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+@media (prefers-color-scheme: dark){.chip[aria-pressed="true"]{background:#1d4e79;border-color:#1d4e79}}
+
+.pub-list{display:flex;flex-direction:column;gap:14px}
+.pub{border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 18px;background:var(--bg-card);box-shadow:var(--shadow)}
+.pub-top{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+.pub h3{font-size:20.5px;line-height:1.3}
+.pub h3 a{color:var(--text)}
+.pub h3 a:hover{color:var(--accent)}
+.year{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--muted);background:var(--bg-soft);border:1px solid var(--line);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.authors{color:var(--muted);font-size:14.5px;margin-top:6px}
+.authors .me{color:var(--text);font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.venue{font-size:14px;color:var(--faint);margin-top:4px;font-style:italic}
+.pub-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.tag{font-size:12px;font-weight:600;letter-spacing:.03em;padding:4px 9px;border-radius:6px;background:var(--gold-bg);color:var(--gold);text-transform:uppercase}
+.cite-badge{font-size:13px;color:var(--muted);border:1px solid var(--line);padding:4px 9px;border-radius:6px}
+.mini-btn{appearance:none;font:inherit;font-size:13px;font-weight:600;border:1px solid var(--line-strong);background:var(--bg);color:var(--text);padding:7px 12px;min-height:36px;border-radius:8px;cursor:pointer}
+.mini-btn:hover{border-color:var(--muted)}
+.ext-link{font-size:13.5px;font-weight:600;display:inline-flex;align-items:center;min-height:36px;padding:6px 4px}
+
+.talk-list{display:flex;flex-direction:column}
+.talk{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.talk:last-child{border-bottom:none}
+.talk-year{font-family:"IBM Plex Mono",monospace;font-size:14px;color:var(--gold);font-weight:500;padding-top:2px}
+.talk h3{font-family:"IBM Plex Sans",sans-serif;font-size:16.5px;font-weight:600;line-height:1.4}
+.talk .authors{margin-top:3px;font-size:14px}
+.talk .venue{margin-top:2px}
+@media(max-width:560px){.talk{grid-template-columns:52px 1fr;gap:12px}}
+
+.ach-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:820px){.ach-grid{grid-template-columns:1fr}}
+.ach{border:1px solid var(--line);border-radius:var(--radius);padding:22px;background:var(--bg-card)}
+.ach h3{font-size:19px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.ach ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
+.ach li{margin-bottom:6px}
+.ach li strong{color:var(--text)}
+.todo{border:1px dashed var(--line-strong);border-radius:10px;padding:14px 16px;color:var(--faint);font-size:14px;background:var(--bg-soft)}
+.todo b{color:var(--muted)}
+
+.intern-card{border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card);box-shadow:var(--shadow);overflow:hidden}
+.intern-head{padding:24px 24px 0;display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+.intern-org{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.intern-head h3{font-size:24px;margin-top:6px;line-height:1.25;max-width:22ch}
+.intern-head h3 a{color:var(--text)}
+.intern-head h3 a:hover{color:var(--accent)}
+.poster-badge{font-size:13px;font-weight:600;color:var(--gold);background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 28%,transparent);padding:8px 12px;border-radius:999px;line-height:1.35;max-width:300px}
+.intern-body{padding:16px 24px 24px}
+.intern-body p{color:var(--muted);font-size:15px;margin:0 0 14px;max-width:74ch}
+.intern-body p strong{color:var(--text)}
+.intern-authors{color:var(--muted);font-size:14.5px;margin:0 0 4px}
+.intern-authors .me{color:var(--text);font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.intern-venue{font-size:14px;color:var(--faint);font-style:italic;margin:0 0 16px}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+@media(max-width:820px){.result-grid{grid-template-columns:1fr}}
+.result{border:1px solid var(--line);border-radius:12px;background:var(--bg-soft);padding:16px}
+.result b{display:block;font-family:"Newsreader",serif;font-size:20px;line-height:1.15;color:var(--text)}
+.result span{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.45}
+.kw-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+
+.repo{display:flex;justify-content:space-between;gap:16px;align-items:center;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;background:var(--bg-card);box-shadow:var(--shadow);flex-wrap:wrap}
+.repo h3{font-family:"IBM Plex Mono",monospace;font-size:17px;font-weight:500}
+.repo p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+.lang-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#da5b0b;margin-right:6px;vertical-align:middle}
+
+footer{margin-top:52px;border-top:1px solid var(--line);padding:32px 0 44px;background:var(--bg-soft)}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer h2{font-size:22px;margin-bottom:8px}
+footer p{color:var(--muted);font-size:14.5px;margin:0;max-width:52ch}
+.foot-links{display:flex;flex-direction:column;gap:2px}
+.foot-links a{min-height:36px;display:inline-flex;align-items:center;font-weight:500;font-size:14.5px;padding:4px 0}
+.copy-toast{position:fixed;left:50%;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 18px);transform:translateX(-50%) translateY(16px);background:var(--text);color:var(--bg);font-size:13.5px;font-weight:500;padding:10px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50}
+.copy-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="Page">
+  <div class="wrap topnav-inner">
+    <span class="brand">Ipsita Bhar · Georgia Tech</span>
+    <div class="navlinks">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#talks">Talks</a>
+      <a href="#internship">Internship</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#code">Code</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="monogram" aria-hidden="true">IB</div>
+      <div>
+        <h1>Ipsita Bhar</h1>
+        <p class="role">PhD Candidate</p>
+        <p class="affil"><strong>Georgia Institute of Technology</strong> · Seismic Laboratory for Imaging and Modeling (SLIM)</p>
+        <div class="interests" aria-label="Research interests">
+          <span class="pill">Inverse Problems</span>
+          <span class="pill">Bayesian Inference</span>
+          <span class="pill">Machine Learning</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="https://scholar.google.com/citations?user=Jvu7iu4AAAAJ&hl=en" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.9V15h2V9L12 3z"/><path d="M5 11.9V16c0 1.7 3.1 3 7 3s7-1.3 7-3v-4.1l-7 3.8-7-3.8z"/></svg>
+            Google Scholar
+          </a>
+          <a class="btn" href="https://github.com/IpsitaBhar" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6"/><path d="M16 6l6 6-6 6"/></svg>
+            GitHub — @IpsitaBhar
+          </a>
+        </div>
+        <div class="metrics" aria-label="Google Scholar metrics">
+          <div class="metric"><b>2</b><span>Citations</span></div>
+          <div class="metric"><b>1</b><span>h-index</span></div>
+          <div class="metric"><b>2</b><span>Scholar publications</span></div>
+        </div>
+        <p class="metrics-note">Metrics as listed on Google Scholar, December 2026.</p>
+      </div>
+    </div>
+
+    <div class="wave" aria-hidden="true">
+      <svg viewBox="0 0 960 120" preserveAspectRatio="none" role="presentation">
+        <g fill="none" stroke-width="1.6">
+          <path d="M0 30 C60 30 70 18 90 18 C110 18 115 42 135 42 C155 42 160 30 220 30 L960 30" stroke="#7fb0d9" opacity=".7"/>
+          <path d="M0 55 C50 55 65 30 90 30 C115 30 125 80 150 80 C175 80 180 55 240 55 L960 55" stroke="#003057" opacity=".9"/>
+          <path d="M0 80 C55 80 68 62 92 62 C116 62 122 98 146 98 C170 98 178 80 235 80 L960 80" stroke="#9a7b1a" opacity=".75"/>
+          <path d="M0 102 C60 102 72 90 94 90 C116 90 120 112 140 112 C160 112 168 102 230 102 L960 102" stroke="#667085" opacity=".55"/>
+        </g>
+      </svg>
+      <div class="wave-cap"><span>Seismic traces — schematic</span><span>Inverse problems · Posterior sampling · Subsurface imaging</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="about">
+    <div class="sec-head"><h2>About</h2></div>
+    <p class="lede">I am a <strong>PhD candidate at the Georgia Institute of Technology</strong>, working with the <strong>Seismic Laboratory for Imaging and Modeling (SLIM)</strong>. My research sits at the intersection of <strong>inverse problems, Bayesian inference, and machine learning</strong> — developing methods to image and characterize the subsurface from seismic data, quantify uncertainty in those estimates, and build data-driven tools for applications including geological carbon storage.</p>
+    <p class="lede" style="margin-top:14px">I <strong>co-developed SAGE</strong>, a framework for amortized posterior sampling in seismic inverse problems, and have <strong>worked extensively on curating real datasets from the North Sea</strong> — including seismic data from the UK National Data Repository — for generative models, work that underpins <strong>OpenSeisML</strong>, a large-scale open benchmark dataset pairing real seismic data with well logs for machine learning. Separately, I contributed to a <strong>sensitivity-aware digital shadow framework</strong> for underground storage, developed using synthetic data.</p>
+  </section>
+
+  <section id="themes">
+    <div class="sec-head"><h2>Research themes</h2></div>
+    <div class="themes">
+      <article class="theme">
+        <span class="num">01</span>
+        <h3>Seismic inverse problems</h3>
+        <p>Recovering subsurface properties from seismic observations — including how wave physics, such as horizontal shear waves, constrains models of geological carbon storage sites.</p>
+      </article>
+      <article class="theme">
+        <span class="num">02</span>
+        <h3>Bayesian inference &amp; uncertainty</h3>
+        <p>Co-developing SAGE — amortized posterior sampling with score-aligned gradient estimation — so subsurface models come with credible uncertainty rather than a single best-fit answer.</p>
+      </article>
+      <article class="theme">
+        <span class="num">03</span>
+        <h3>Machine learning for the subsurface</h3>
+        <p>Extensive curation of real North Sea datasets for generative models, open benchmark datasets (OpenSeisML), and foundation models for seismic properties. Separately, contributions to sensitivity-aware digital shadows for underground storage, developed using synthetic data.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="sec-head"><h2>Publications</h2><span class="count">Google Scholar · 2 listed</span></div>
+    <p style="color:var(--muted);font-size:14.5px;margin:0 0 16px;max-width:72ch">Peer-tracked publications from Google Scholar only. Conference talks and contributions from SLIM are listed separately in Talks below.</p>
+
+    <div class="filters" role="group" aria-label="Filter publications by year">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="2026" aria-pressed="false">2026</button>
+    </div>
+
+    <div class="pub-list" id="pubList">
+      <article class="pub" data-year="2026">
+        <div class="pub-top">
+          <h3><a href="https://arxiv.org/abs/2603.14423" target="_blank" rel="noopener">OpenSeisML: A Benchmark Dataset for Seismic Imaging and Machine Learning</a></h3>
+          <span class="year">2026</span>
+        </div>
+        <p class="authors">Yash Srivastava, <span class="me">Ipsita Bhar</span>, Felix J. Herrmann</p>
+        <p class="venue">arXiv preprint arXiv:2603.14423</p>
+        <div class="pub-meta">
+          <span class="tag">Dataset · Benchmark</span>
+          <span class="cite-badge">Cited by 2 — Google Scholar</span>
+          <a class="ext-link" href="https://arxiv.org/abs/2603.14423" target="_blank" rel="noopener">arXiv ↗</a>
+          <button class="mini-btn" data-bibtex="@article{srivastava2026openseisml, title={OpenSeisML: A Benchmark Dataset for Seismic Imaging and Machine Learning}, author={Srivastava, Yash and Bhar, Ipsita and Herrmann, Felix J.}, journal={arXiv preprint arXiv:2603.14423}, year={2026}}">Copy BibTeX</button>
+        </div>
+      </article>
+
+      <article class="pub" data-year="2026">
+        <div class="pub-top">
+          <h3>SAGE: Score-Aligned Gradient Estimation for Amortized Posterior Sampling in Seismic Inverse Problems</h3>
+          <span class="year">2026</span>
+        </div>
+        <p class="authors"><span class="me">I. Bhar</span>, J. Jaisinghani, S. Khan, P. Vashisth, S. Mukhopadhyay, M. Ravishankar</p>
+        <p class="venue">As listed on Google Scholar, 2026</p>
+        <div class="pub-meta">
+          <span class="tag">Bayesian Inference</span>
+          <span class="tag">Inverse Problems</span>
+          <button class="mini-btn" data-bibtex="@article{bhar2026sage, title={SAGE: Score-Aligned Gradient Estimation for Amortized Posterior Sampling in Seismic Inverse Problems}, author={Bhar, I. and Jaisinghani, J. and Khan, S. and Vashisth, P. and Mukhopadhyay, S. and Ravishankar, M.}, year={2026}}">Copy BibTeX</button>
+        </div>
+      </article>
+    </div>
+    <p style="color:var(--faint);font-size:13.5px;margin-top:14px">Full and up-to-date list: <a href="https://scholar.google.com/citations?user=Jvu7iu4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar profile ↗</a></p>
+  </section>
+
+  <section id="talks">
+    <div class="sec-head"><h2>Talks &amp; Conference Contributions</h2><span class="count">SLIM Bibliography · 11 listed</span></div>
+    <p style="color:var(--muted);font-size:14.5px;margin:0 0 8px;max-width:72ch">Separate from Publications above. Talks and conference contributions as listed in the SLIM bibliography for Ipsita Bhar, grouped by year.</p>
+
+    <h3 style="font-family:var(--font-mono, 'IBM Plex Mono', monospace);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:22px 0 4px">2026</h3>
+    <div class="talk-list">
+      <div class="talk"><span class="talk-year">2026</span><div>
+        <h3>SAGE: Subsurface AI-driven Geostatistical Extraction with proxy posterior</h3>
+        <p class="authors">Huseyin Tuna Erdinc, <span class="me">I. Bhar</span>, Rafael Orozco, T. Souza, and Felix J. Herrmann</p>
+        <p class="venue">International Meeting for Applied Geoscience and Energy, 2026</p>
+      </div></div>
+      <div class="talk"><span class="talk-year">2026</span><div>
+        <h3>OpenSeisML: Open Large-Scale Real Seismic and well-log Dataset for Generative AI</h3>
+        <p class="authors"><span class="me">I. Bhar</span>, Huseyin Tuna Erdinc, T. Souza, Charles Jones, and Felix J. Herrmann</p>
+        <p class="venue">International Meeting for Applied Geoscience and Energy, 2026</p>
+      </div></div>
+      <div class="talk"><span class="talk-year">2026</span><div>
+        <h3>Learned Multiphysics Inversion with Differentiable Programming &amp; Machine Learning: An open-source path from wave physics to CO2 digital twins</h3>
+        <p class="authors">Mathias Louboutin, <span class="me">I. Bhar</span>, Huseyin Tuna Erdinc, and Felix J. Herrmann</p>
+        <p class="venue">EAGE Workshop: Open for Energy: Open Source, Open Data, Open Models, EAGE, Aberdeen, 2026</p>
+      </div></div>
+      <div class="talk"><span class="talk-year">2026</span><div>
+        <h3>Foundation models for Full-Waveform Inference w/ Uncertainty Quatification</h3>
+        <p class="authors">Huseyin Tuna Erdinc, <span class="me">I. Bhar</span>, S. Zeng, Rafael Orozco, Ziyi Yin, and Felix J. Herrmann</p>
+        <p class="venue">1st AIHPG - Artificial Intelligence &amp; High-Performance Geophysics Workshop, Natal, Brazil, 2026</p>
+      </div></div>
+    </div>
+
+    <h3 style="font-family:var(--font-mono, 'IBM Plex Mono', monospace);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:26px 0 4px">2025</h3>
+    <div class="talk-list">
+      <div class="talk"><span class="talk-year">2025</span><div>
+        <h3>Seismic Dataset Curation from UK National Data Repository to Validate SAGE and WISE</h3>
+        <p class="authors"><span class="me">I. Bhar</span>, Huseyin Tuna Erdinc, T. Souza, Rafael Orozco, and Felix J. Herrmann</p>
+        <p class="venue">ML4SEISMIC Partners Meeting, 2025</p>
+      </div></div>
+      <div class="talk"><span class="talk-year">2025</span><div>
+        <h3>SAGE - Subsurface modeling with AI-driven Geostatistical Extraction and evaluation on North Sea Data</h3>
+        <p class="authors">Huseyin Tuna Erdinc, <span class="me">I. Bhar</span>, T. Souza, Rafael Orozco, and Felix J. Herrmann</p>
+        <p class="venue">ML4SEISMIC Partners Meeting, 2025</p>
+      </div></div>
+      <div class="talk"><span class="talk-year">2025</span><div>
+        <h3>It&rsquo;s All in the Context: Sensitivity-Aware Digital Twins for Underground Storage</h3>
+        <p class="authors">Abhinav Prakash Gahlot, <span class="me">I. Bhar</span>, and Felix J. Herrmann</p>
+        <p class="venue">SIAM Conference on Mathematical &amp; Computational Issues in the Geosciences, Baton Rouge, 2025</p>
+      </div></div>
+      <div class="talk"><span class="talk-year">2025</span><div>
+        <h3>Context-Aware Digital Twin for Underground Storage Operations and Decision Making</h3>
+        <p class="authors">Abhinav Prakash Gahlot, Haoyun Li, <span class="me">I. Bhar</span>, Huseyin Tuna Erdinc, Rafael Orozco, Ziyi Yin, and Felix J. Herrmann</p>
+        <p class="venue">Data Assimilation and Inverse Problems for Digital Twins Workshop 205, IMSI, Chicago, 2025</p>
+      </div></div>
+      <div class="talk"><span class="talk-year">2025</span><div>
+        <h3>Context-aware Digital Twin for Underground Storage</h3>
+        <p class="authors">Abhinav Prakash Gahlot, Haoyun Li, <span class="me">I. Bhar</span>, Huseyin Tuna Erdinc, Rafael Orozco, Ziyi Yin, and Felix J. Herrmann</p>
+        <p class="venue">Artificial Intelligence and Digital Twins for Earth Systems 2025, Austin, TX, 2025</p>
+      </div></div>
+      <div class="talk"><span class="talk-year">2025</span><div>
+        <h3>Context- and uncertainty-aware Digital Twins for Integrated Reservoir Management</h3>
+        <p class="authors">Abhinav Prakash Gahlot, <span class="me">I. Bhar</span>, Haoyun Li, and Felix J. Herrmann</p>
+        <p class="venue">SEG/SPE 2nd Integrated Reservoir Characterization, Surveillance, and Management Workshop: Advances and Challenges, 2025</p>
+      </div></div>
+    </div>
+
+    <h3 style="font-family:var(--font-mono, 'IBM Plex Mono', monospace);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:26px 0 4px">2024</h3>
+    <div class="talk-list">
+      <div class="talk"><span class="talk-year">2024</span><div>
+        <h3>Sensitivity of Horizontal shear waves on Geological Carbon Storage</h3>
+        <p class="authors"><span class="me">I. Bhar</span>, Abhinav Prakash Gahlot, and Felix J. Herrmann</p>
+        <p class="venue">ML4SEISMIC Partners Meeting, 2024</p>
+      </div></div>
+    </div>
+    <p style="color:var(--faint);font-size:13.5px;margin-top:16px">Listed from the <a href="http://slim.gatech.edu/biblio" target="_blank" rel="noopener">SLIM bibliography</a> — Seismic Laboratory for Imaging and Modeling, Georgia Tech.</p>
+  </section>
+
+  <section id="internship">
+    <div class="sec-head"><h2>Internship</h2><span class="count">TGS</span></div>
+    <article class="intern-card">
+      <div class="intern-head">
+        <div>
+          <span class="intern-org">Internship · TGS</span>
+          <h3><a href="https://openreview.net/forum?id=B0HFtkMGxa" target="_blank" rel="noopener">Continuous 3D Dip Field and Velocity interpolation from sparse 2D Seismic Survey with Sinusoidal Implicit Neural Networks (SIREN)</a></h3>
+        </div>
+        <span class="poster-badge">Selected for poster presentation, NeurIPS 2026 Workshop on Physical World AI (PhysWorldAI)</span>
+      </div>
+      <div class="intern-body">
+        <p class="intern-authors"><span class="me">Ipsita Bhar</span>, Mark Roberts, Xin Zhao, Daniel Davies, Alejandro Valenciano</p>
+        <p class="intern-venue">The 1st Workshop on Physical World AI: Geometry, Characteristics, and Multimodal Sensing (NeurIPS 2026) — PhysWorldAI workshop</p>
+
+        <p>During my internship at <strong>TGS</strong>, I worked on <strong>Implicit Neural Representations using SIREN</strong> for <strong>3D velocity and dip field generation and interpolation from seismic 2D lines</strong>.</p>
+        <p>2D seismic surveys are cost-effective, but they cannot reliably capture out-of-plane structures, while dense 3D acquisition is constrained by cost, metoceanic conditions, and regulations. Interpolating sparse 2D lines into 3D volumes with existing approaches can also introduce gridding artifacts and reduce lateral continuity. This work addresses that gap by learning a continuous, coordinate-based representation of velocity and dip fields directly from sparse 2D observations.</p>
+
+        <div class="result-grid" aria-label="Selected results">
+          <div class="result"><b>SSIM 0.9995 · R 0.9999</b><span>On a representative 20-line dataset, SIREN outperformed Sigmoid and ReLU activations for dip interpolation, with NRMSE of 0.44%.</span></div>
+          <div class="result"><b>~194,000 km² — Brazil</b><span>On a large marine dataset from Brazil, mean SSIM reached 0.9970 for velocity and 0.9858 for dip fields.</span></div>
+          <div class="result"><b>Smoother, fewer artifacts</b><span>Interpolation quality remained qualitatively consistent as line sparsity increased, with smoother results and reduced artifacts compared with legacy methods.</span></div>
+        </div>
+
+        <div class="pub-meta">
+          <a class="ext-link" href="https://openreview.net/forum?id=B0HFtkMGxa" target="_blank" rel="noopener">OpenReview ↗</a>
+        </div>
+        <div class="kw-row" aria-label="Paper keywords">
+          <span class="pill">Implicit Neural Networks</span>
+          <span class="pill">SIREN</span>
+          <span class="pill">Seismic exploration</span>
+          <span class="pill">Velocity Modeling</span>
+          <span class="pill">Dip field</span>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="achievements">
+    <div class="sec-head"><h2>Professional achievements</h2></div>
+    <div class="ach-grid">
+      <div class="ach">
+        <h3>Research milestones</h3>
+        <ul>
+          <li><strong>PhD Candidate</strong> — Georgia Institute of Technology, with a verified gatech.edu Scholar profile.</li>
+          <li><strong>Researcher, SLIM</strong> — Seismic Laboratory for Imaging and Modeling, Georgia Tech, in Felix J. Herrmann&rsquo;s group.</li>
+          <li><strong>Co-developer, SAGE</strong> — score-aligned gradient estimation for amortized posterior sampling in seismic inverse problems.</li>
+          <li><strong>Co-author, OpenSeisML</strong> — open benchmark dataset for seismic imaging and machine learning (arXiv:2603.14423).</li>
+          <li><strong>Dataset curation, North Sea</strong> — extensive work curating real North Sea datasets for generative models.</li>
+          <li><strong>Contributor, sensitivity-aware digital shadow</strong> — framework for underground storage developed using synthetic data.</li>
+          <li><strong>Presenter &amp; contributor</strong> — ML4Seismic Partners Meetings (2024–2026), IMAGE, EAGE Workshop, and SIAM Geosciences.</li>
+          <li><strong>NeurIPS 2026 Workshop poster</strong> — first-author SIREN paper from my TGS internship selected for poster presentation at the NeurIPS 2026 Workshop on Physical World AI (PhysWorldAI).</li>
+          <li><strong>Intern, TGS</strong> — Implicit Neural Representation (SIREN) for 3D velocity and dip field generation from seismic 2D lines.</li>
+        </ul>
+      </div>
+      <div class="ach">
+        <h3>Awards, teaching &amp; service</h3>
+        <div class="todo"><b>Ready to fill in.</b> No awards, teaching, or service entries were provided yet, so none are listed here. Add fellowships, honors, courses taught, reviewing, or mentoring and they will appear in this section.</div>
+        <ul style="margin-top:14px">
+          <li>Awards &amp; honors — <em>to be added</em></li>
+          <li>Teaching &amp; mentoring — <em>to be added</em></li>
+          <li>Service &amp; reviewing — <em>to be added</em></li>
+          <li>Grants &amp; fellowships — <em>to be added</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="code">
+    <div class="sec-head"><h2>Code &amp; projects</h2></div>
+    <div class="repo">
+      <div>
+        <h3><span class="lang-dot" aria-hidden="true"></span>IpsitaBhar / Projects-Data-Analysis</h3>
+        <p>Public repository · Jupyter Notebook — data analysis projects on GitHub.</p>
+      </div>
+      <a class="btn" href="https://github.com/IpsitaBhar/Projects-Data-Analysis" target="_blank" rel="noopener">View repository ↗</a>
+    </div>
+    <p style="color:var(--faint);font-size:13.5px;margin-top:12px">All public code: <a href="https://github.com/IpsitaBhar" target="_blank" rel="noopener">github.com/IpsitaBhar ↗</a></p>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap foot-grid">
+    <div>
+      <h2>Contact &amp; profiles</h2>
+      <p>Ipsita Bhar is a PhD candidate at the Georgia Institute of Technology (verified email domain: gatech.edu). The fastest way to follow new publications is via Google Scholar.</p>
+    </div>
+    <div class="foot-links">
+      <a href="https://scholar.google.com/citations?user=Jvu7iu4AAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+      <a href="https://github.com/IpsitaBhar" target="_blank" rel="noopener">GitHub — @IpsitaBhar ↗</a>
+      <a href="#publications">Publications</a>
+      <a href="#talks">Talks &amp; contributions</a>
+    </div>
+  </div>
+</footer>
+
+<div class="copy-toast" id="toast" role="status" aria-live="polite">BibTeX copied</div>
+
+<script>
+(function(){
+  // Year filter for publications
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var pubs = document.querySelectorAll('#pubList .pub');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      pubs.forEach(function(p){
+        p.classList.toggle('hidden', f !== 'all' && p.getAttribute('data-year') !== f);
+      });
+    });
+  });
+  // Copy BibTeX
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  document.querySelectorAll('[data-bibtex]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-bibtex');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function(){ showToast('BibTeX copied'); }, function(){ showToast('Copy failed — select manually'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); showToast('BibTeX copied'); } catch(e){ showToast('Copy failed'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
