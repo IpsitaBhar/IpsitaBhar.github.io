@@ -141,11 +141,6 @@ section{padding:44px 0 8px}
 .intern-authors{color:var(--muted);font-size:14.5px;margin:0 0 4px}
 .intern-authors .me{color:var(--text);font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
 .intern-venue{font-size:14px;color:var(--faint);font-style:italic;margin:0 0 16px}
-.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
-@media(max-width:820px){.result-grid{grid-template-columns:1fr}}
-.result{border:1px solid var(--line);border-radius:12px;background:var(--bg-soft);padding:16px}
-.result b{display:block;font-family:"Newsreader",serif;font-size:20px;line-height:1.15;color:var(--text)}
-.result span{display:block;font-size:13px;color:var(--muted);margin-top:6px;line-height:1.45}
 .kw-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 
 .repo{display:flex;justify-content:space-between;gap:16px;align-items:center;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;background:var(--bg-card);box-shadow:var(--shadow);flex-wrap:wrap}
@@ -392,12 +387,6 @@ footer p{color:var(--muted);font-size:14.5px;margin:0;max-width:52ch}
 
         <p>During my internship at <strong>TGS</strong>, I worked on <strong>Implicit Neural Representations using SIREN</strong> for <strong>3D velocity and dip field generation and interpolation from seismic 2D lines</strong>.</p>
         <p>2D seismic surveys are cost-effective, but they cannot reliably capture out-of-plane structures, while dense 3D acquisition is constrained by cost, metoceanic conditions, and regulations. Interpolating sparse 2D lines into 3D volumes with existing approaches can also introduce gridding artifacts and reduce lateral continuity. This work addresses that gap by learning a continuous, coordinate-based representation of velocity and dip fields directly from sparse 2D observations.</p>
-
-        <div class="result-grid" aria-label="Selected results">
-          <div class="result"><b>SSIM 0.9995 · R 0.9999</b><span>On a representative 20-line dataset, SIREN outperformed Sigmoid and ReLU activations for dip interpolation, with NRMSE of 0.44%.</span></div>
-          <div class="result"><b>~194,000 km² — Brazil</b><span>On a large marine dataset from Brazil, mean SSIM reached 0.9970 for velocity and 0.9858 for dip fields.</span></div>
-          <div class="result"><b>Smoother, fewer artifacts</b><span>Interpolation quality remained qualitatively consistent as line sparsity increased, with smoother results and reduced artifacts compared with legacy methods.</span></div>
-        </div>
 
         <div class="pub-meta">
           <a class="ext-link" href="https://openreview.net/forum?id=B0HFtkMGxa" target="_blank" rel="noopener">OpenReview ↗</a>
