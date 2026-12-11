@@ -204,12 +204,10 @@ footer p{color:var(--muted);font-size:14.5px;margin:0;max-width:52ch}
             GitHub — @IpsitaBhar
           </a>
         </div>
-        <div class="metrics" aria-label="Google Scholar metrics">
-          <div class="metric"><b>2</b><span>Citations</span></div>
-          <div class="metric"><b>1</b><span>h-index</span></div>
-          <div class="metric"><b>2</b><span>Scholar publications</span></div>
+        <div class="metrics" aria-label="Publications">
+          <div class="metric"><b>2</b><span>Publications</span></div>
         </div>
-        <p class="metrics-note">Metrics as listed on Google Scholar, December 2026.</p>
+        <p class="metrics-note">Publications listed from arXiv, 2026.</p>
       </div>
     </div>
 
@@ -222,7 +220,7 @@ footer p{color:var(--muted);font-size:14.5px;margin:0;max-width:52ch}
           <path d="M0 102 C60 102 72 90 94 90 C116 90 120 112 140 112 C160 112 168 102 230 102 L960 102" stroke="#667085" opacity=".55"/>
         </g>
       </svg>
-      <div class="wave-cap"><span>Seismic traces — schematic</span><span>Inverse problems · Posterior sampling · Subsurface imaging</span></div>
+      <div class="wave-cap"><span>Seismic traces — schematic</span><span>Inverse problems · Proxy posterior · Subsurface imaging</span></div>
     </div>
   </div>
 </header>
@@ -232,7 +230,7 @@ footer p{color:var(--muted);font-size:14.5px;margin:0;max-width:52ch}
   <section id="about">
     <div class="sec-head"><h2>About</h2></div>
     <p class="lede">I am a <strong>PhD candidate at the Georgia Institute of Technology</strong>, working with the <strong>Seismic Laboratory for Imaging and Modeling (SLIM)</strong>. My research sits at the intersection of <strong>inverse problems, Bayesian inference, and machine learning</strong> — developing methods to image and characterize the subsurface from seismic data, quantify uncertainty in those estimates, and build data-driven tools for applications including geological carbon storage.</p>
-    <p class="lede" style="margin-top:14px">I <strong>co-developed SAGE</strong>, a framework for amortized posterior sampling in seismic inverse problems, and have <strong>worked extensively on curating real datasets from the North Sea</strong> — including seismic data from the UK National Data Repository — for generative models, work that underpins <strong>OpenSeisML</strong>, a large-scale open benchmark dataset pairing real seismic data with well logs for machine learning. Separately, I contributed to a <strong>sensitivity-aware digital shadow framework</strong> for underground storage, developed using synthetic data.</p>
+    <p class="lede" style="margin-top:14px">I <strong>co-developed SAGE</strong> (Subsurface AI-driven Geostatistical Extraction with proxy posterior), a framework for statistically consistent proxy velocity generation from incomplete observations — sparse well logs and migrated seismic images — and have <strong>worked extensively on curating real datasets from the North Sea</strong> — including seismic data from the UK National Data Repository — for generative models, work that underpins <strong>OpenSeisML</strong>, an open large-scale real seismic and well-log dataset for generative AI. Separately, I contributed to a <strong>sensitivity-aware digital shadow framework</strong> for underground storage, developed using synthetic data.</p>
   </section>
 
   <section id="themes">
@@ -246,19 +244,19 @@ footer p{color:var(--muted);font-size:14.5px;margin:0;max-width:52ch}
       <article class="theme">
         <span class="num">02</span>
         <h3>Bayesian inference &amp; uncertainty</h3>
-        <p>Co-developing SAGE — amortized posterior sampling with score-aligned gradient estimation — so subsurface models come with credible uncertainty rather than a single best-fit answer.</p>
+        <p>Co-developing SAGE — Subsurface AI-driven Geostatistical Extraction with proxy posterior — which learns a proxy posterior over velocity models from sparse well logs and migrated seismic images, so subsurface models come with credible uncertainty rather than a single best-fit answer.</p>
       </article>
       <article class="theme">
         <span class="num">03</span>
         <h3>Machine learning for the subsurface</h3>
-        <p>Extensive curation of real North Sea datasets for generative models, open benchmark datasets (OpenSeisML), and foundation models for seismic properties. Separately, contributions to sensitivity-aware digital shadows for underground storage, developed using synthetic data.</p>
+        <p>Extensive curation of real North Sea datasets for generative models, OpenSeisML — an open large-scale real seismic and well-log dataset for generative AI — and foundation models for seismic properties. Separately, contributions to sensitivity-aware digital shadows for underground storage, developed using synthetic data.</p>
       </article>
     </div>
   </section>
 
   <section id="publications">
-    <div class="sec-head"><h2>Publications</h2><span class="count">Google Scholar · 2 listed</span></div>
-    <p style="color:var(--muted);font-size:14.5px;margin:0 0 16px;max-width:72ch">Peer-tracked publications from Google Scholar only. Conference talks and contributions from SLIM are listed separately in Talks below.</p>
+    <div class="sec-head"><h2>Publications</h2><span class="count">arXiv · 2 listed</span></div>
+    <p style="color:var(--muted);font-size:14.5px;margin:0 0 16px;max-width:72ch">Publications as listed on arXiv. Conference talks and contributions from SLIM are listed separately in Talks below.</p>
 
     <div class="filters" role="group" aria-label="Filter publications by year">
       <button class="chip" data-filter="all" aria-pressed="true">All</button>
@@ -268,30 +266,32 @@ footer p{color:var(--muted);font-size:14.5px;margin:0;max-width:52ch}
     <div class="pub-list" id="pubList">
       <article class="pub" data-year="2026">
         <div class="pub-top">
-          <h3><a href="https://arxiv.org/abs/2603.14423" target="_blank" rel="noopener">OpenSeisML: A Benchmark Dataset for Seismic Imaging and Machine Learning</a></h3>
+          <h3><a href="https://arxiv.org/html/2605.20539v1" target="_blank" rel="noopener">OpenSeisML: Open Large-Scale Real Seismic and well-log Dataset for Generative AI</a></h3>
           <span class="year">2026</span>
         </div>
-        <p class="authors">Yash Srivastava, <span class="me">Ipsita Bhar</span>, Felix J. Herrmann</p>
-        <p class="venue">arXiv preprint arXiv:2603.14423</p>
+        <p class="authors"><span class="me">Ipsita Bhar</span>, Huseyin Tuna Erdinc, Thales Souza, Charles Jones, Felix J. Herrmann</p>
+        <p class="venue">arXiv preprint arXiv:2605.20539</p>
+        <p style="color:var(--muted);font-size:14.5px;margin:10px 0 0;max-width:72ch">Real seismic datasets curated from publicly available surveys in the UK National Data Repository, with an automated curation pipeline and checkshot-based time-to-depth conversion, to support generative AI workflows for seismic inversion and provide priors for inversion.</p>
         <div class="pub-meta">
-          <span class="tag">Dataset · Benchmark</span>
-          <span class="cite-badge">Cited by 2 — Google Scholar</span>
-          <a class="ext-link" href="https://arxiv.org/abs/2603.14423" target="_blank" rel="noopener">arXiv ↗</a>
-          <button class="mini-btn" data-bibtex="@article{srivastava2026openseisml, title={OpenSeisML: A Benchmark Dataset for Seismic Imaging and Machine Learning}, author={Srivastava, Yash and Bhar, Ipsita and Herrmann, Felix J.}, journal={arXiv preprint arXiv:2603.14423}, year={2026}}">Copy BibTeX</button>
+          <span class="tag">Dataset · Generative AI</span>
+          <a class="ext-link" href="https://arxiv.org/html/2605.20539v1" target="_blank" rel="noopener">arXiv ↗</a>
+          <button class="mini-btn" data-bibtex="@article{bhar2026openseisml, title={OpenSeisML: Open Large-Scale Real Seismic and well-log Dataset for Generative AI}, author={Bhar, Ipsita and Erdinc, Huseyin Tuna and Souza, Thales and Jones, Charles and Herrmann, Felix J.}, journal={arXiv preprint arXiv:2605.20539}, year={2026}}">Copy BibTeX</button>
         </div>
       </article>
 
       <article class="pub" data-year="2026">
         <div class="pub-top">
-          <h3>SAGE: Score-Aligned Gradient Estimation for Amortized Posterior Sampling in Seismic Inverse Problems</h3>
+          <h3><a href="https://arxiv.org/abs/2604.00307" target="_blank" rel="noopener">SAGE: Subsurface AI-driven Geostatistical Extraction with proxy posterior</a></h3>
           <span class="year">2026</span>
         </div>
-        <p class="authors"><span class="me">I. Bhar</span>, J. Jaisinghani, S. Khan, P. Vashisth, S. Mukhopadhyay, M. Ravishankar</p>
-        <p class="venue">As listed on Google Scholar, 2026</p>
+        <p class="authors">Huseyin Tuna Erdinc, <span class="me">Ipsita Bhar</span>, Rafael Orozco, Thales Souza, Felix J. Herrmann</p>
+        <p class="venue">arXiv preprint arXiv:2604.00307 · Submitted 31 Mar 2026</p>
+        <p style="color:var(--muted);font-size:14.5px;margin:10px 0 0;max-width:72ch">A framework for statistically consistent proxy velocity generation from incomplete observations — sparse well logs and migrated seismic images. SAGE learns a proxy posterior during training and, at inference, produces full-resolution velocity fields conditioned solely on migrated images.</p>
         <div class="pub-meta">
           <span class="tag">Bayesian Inference</span>
           <span class="tag">Inverse Problems</span>
-          <button class="mini-btn" data-bibtex="@article{bhar2026sage, title={SAGE: Score-Aligned Gradient Estimation for Amortized Posterior Sampling in Seismic Inverse Problems}, author={Bhar, I. and Jaisinghani, J. and Khan, S. and Vashisth, P. and Mukhopadhyay, S. and Ravishankar, M.}, year={2026}}">Copy BibTeX</button>
+          <a class="ext-link" href="https://arxiv.org/abs/2604.00307" target="_blank" rel="noopener">arXiv ↗</a>
+          <button class="mini-btn" data-bibtex="@article{erdinc2026sage, title={SAGE: Subsurface AI-driven Geostatistical Extraction with proxy posterior}, author={Erdinc, Huseyin Tuna and Bhar, Ipsita and Orozco, Rafael and Souza, Thales and Herrmann, Felix J.}, journal={arXiv preprint arXiv:2604.00307}, year={2026}}">Copy BibTeX</button>
         </div>
       </article>
     </div>
@@ -416,8 +416,8 @@ footer p{color:var(--muted);font-size:14.5px;margin:0;max-width:52ch}
         <ul>
           <li><strong>PhD Candidate</strong> — Georgia Institute of Technology, with a verified gatech.edu Scholar profile.</li>
           <li><strong>Researcher, SLIM</strong> — Seismic Laboratory for Imaging and Modeling, Georgia Tech, in Felix J. Herrmann&rsquo;s group.</li>
-          <li><strong>Co-developer, SAGE</strong> — score-aligned gradient estimation for amortized posterior sampling in seismic inverse problems.</li>
-          <li><strong>Co-author, OpenSeisML</strong> — open benchmark dataset for seismic imaging and machine learning (arXiv:2603.14423).</li>
+          <li><strong>Co-developer, SAGE</strong> — Subsurface AI-driven Geostatistical Extraction with proxy posterior, for statistically consistent proxy velocity generation from sparse well logs and migrated seismic images (arXiv:2604.00307).</li>
+          <li><strong>First author, OpenSeisML</strong> — Open Large-Scale Real Seismic and well-log Dataset for Generative AI (arXiv:2605.20539).</li>
           <li><strong>Dataset curation, North Sea</strong> — extensive work curating real North Sea datasets for generative models.</li>
           <li><strong>Contributor, sensitivity-aware digital shadow</strong> — framework for underground storage developed using synthetic data.</li>
           <li><strong>Presenter &amp; contributor</strong> — ML4Seismic Partners Meetings (2024–2026), IMAGE, EAGE Workshop, and SIAM Geosciences.</li>
